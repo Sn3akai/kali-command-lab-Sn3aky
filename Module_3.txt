@@ -1,0 +1,13 @@
+- Full Name: Kharl Perry Camson
+- GitHub username: Sn3akai
+- Environment used (Real Kali VM or Practice Terminal): Practice Terminal
+- Gateway IP:192.168.56.1
+- scanme.nmap.org IP: 45.33.32.156
+- Open ports found:22,80,9929,31337
+- Decoded flag: FLAG{Kali_Linux_Master}%
+- Decoded bonus message: You can reset, refocus, readjust, and restart as many times as you need to keep moving forward
+- Problems met and fixes (1 to 2 lines): Open ports and using base64 which is not secured
+- Practice Terminal users: paste final_report.txt and FINAL_REPORT_CLIENT.txt below
+- Honor statement: I typed every command myself and used only the authorized targets.
+- Required screenshots (13 only)
+
